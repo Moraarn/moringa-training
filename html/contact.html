@@ -5,14 +5,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us</title>
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 
 <body>
     <header>
-        <h1>Beautiful Moraa Contacts</h1>
+        <!-- <h1>Beautiful Moraa Contacts</h1> -->
         <nav>
-            <ul>
+            <ul class="nav-links">
                 <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
                 <li><a href="contact.html">CONTACT</a></li>
                 <li><a href="services.html">SERVICES</a></li>
             </ul>
@@ -20,22 +22,58 @@
     </header>
 
     <main>
+        <section id="contact-section">
 
-        <form action="mailto:moraar976@gmail.com" method="post">
-            <label for="name">Name:</label><br>
-            <input type="text" id="name" name="name"><br><br>
-            <label for="email">Email:</label><br>
-            <input type="email" id="email" name="email"><br><br>
-            <label for="subject">Choose a Subject:</label><br><br>
-            <select id="subject" name="subject">
-                <option value="general">General Inquiry</option>
-                <option value="support">Support</option>
-                <option value="feedback">Feedback</option>
-            </select><br><br>
-            <label for="message">Message:</label><br>
-            <textarea id="message" name="message"></textarea><br><br>
-            <input type="submit" value="Send"><br><br>
-        </form>
+            <section id="contact-main">
+
+                <h2>Get In Touch</h2><br>
+
+                <p style="color: #b05807;">I would like to hear from you!</p> <br>
+                <p style="text-align: center;">I f you have any inqueries or just wanna say hi<br>,please use the
+                    contact form</p>
+            </section>
+            <section id="contact-form">
+
+                <form action="mailto:moraar976@gmail.com" method="post" enctype="text/plain">
+                    <section id="contact-mainform">
+                        <div class="form-group">
+                            <label for="name">FirstName:</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your first name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastname">LastName:</label>
+                            <input type="text" id="lastname" name="lastname" placeholder="Enter your last name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Choose a Subject:</label>
+                            <select id="subject" name="subject" placeholder="Select a subject" required>
+                                <option value="" disabled selected>Select a subject</option>
+                                <option value="general" style="color:beige">General Inquiry</option>
+                                <option value="support">Support</option>
+                                <option value="feedback">Feedback</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message:</label>
+                            <textarea id="message" name="message" placeholder="Enter your message"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <input type="checkbox" id="subscribe" name="subscribe" value="yes"></input>
+                            <label for="subscribe">Subscribe to our newsletter:</label>
+                            <br><br>
+                        </div>
+                        <div class="form-group">
+                            <input type="submit" value="Send">
+                        </div>
+                    </section>
+                </form>
+            </section>
+
+        </section>
 
         <address>
             <p>Written by: Beautiful Moraa</p>

@@ -5,14 +5,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HTML LESSON AT MORINGA</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        h1 {
+            color: rgb(27, 27, 26);
+        }
+
+        p.hobbies {
+            color: rgb(119, 9, 78);
+        }
+
+        p#passion {
+            color: rgb(6, 212, 216);
+        }
+
+        p#me {
+            color: rgb(220, 148, 13);
+        }
+    </style>
 </head>
 
 <body>
     <header>
-        <h1> About Beautiful Moraa</h1>
+        <!-- <h1> About Beautiful Moraa</h1> -->
         <nav>
-            <ul>
+            <ul class="nav-links">
                 <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
                 <li><a href="contact.html">CONTACT</a></li>
                 <li><a href="services.html">SERVICES</a></li>
             </ul>
@@ -20,42 +39,59 @@
     </header>
     <main>
         <section>
-            <p><b><u>MY HOBBIES</u></b></p>
+            <p class="hobbies"><b><u>MY HOBBIES</u></b>
             <ul>
                 <li>Coding</li>
                 <li>Travelling</li>
                 <li>Eating</li>
             </ul>
+            </p>
 
-            <p><b><u>MY TOP 3 GOALS</u></b></p>
+            <p><b><u>MY TOP 3 GOALS</u></b>
             <ol>
                 <li>Learning Cybersecurity</li>
                 <li>Being great at Hacking</li>
                 <li>Be the best Software DEveloper</li>
             </ol>
+            </p>
+
+            <p id="passion"><b><u>MY PASSION</u></b></p>
+            <p id="me"> I am passionate about technology and innovation.
+                I love exploring new technologies and finding creative solutions to complex problems.
+
+            </p>
 
             <table border="1">
-                <caption><b><u><i>SKILLS</i></u></b></caption>
+                <!-- <caption><b><u><i>SKILLS</i></u></b></caption> -->
                 <thead>
                     <tr>
-                        <th>Nextjs</th>
-                        <th>Typescript</th>
-                        <th>MongoDB</th>
-                        <th>Nodejs</th>
+                        <th>SKILLS
+
+                        </th>
+                        <th>LEVEL</th>
+
                     </tr>
                 </thead>
 
 
                 <tbody>
                     <tr>
+                        <td>Typescript</td>
                         <td>Intermediate</td>
-                        <td> Expert</td>
-                        <td> Intermediate</td>
-                        <td>Expert</td>
+
                     </tr>
+
+
                 </tbody>
 
             </table>
+
+
+            <p style="color: rgb(220, 148, 13)">Get THIS SKILLS AT <a href="https://www.w3schools.com" title="ruth" target="_blank">W3schools</a></p>
+
+            <iframe src="https://maps.google.com/maps?q=kenya&t=&z=13&ie=UTF8&iwloc=&output=embed" title="ruth"
+                width="300" height="250" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
 
         </section>
 
