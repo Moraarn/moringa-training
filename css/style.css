@@ -110,7 +110,6 @@ nav {
     display: flex;
     justify-content: center;
     list-style: none;
-    position: sticky;
   }
 
   .nav-links :hover {
@@ -133,6 +132,8 @@ nav {
   position: sticky;
   top: 0;
   z-index: 1000;
+  border-bottom: 1px;
+  border-bottom-color: #000; ;
   backdrop-filter: blur(6px);
 }
 
