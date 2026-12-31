@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact · Ruth Moraa</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/contact.css" />
+    <link rel="stylesheet" href="css/about.css" />
+  </head>
+
+  <body id="contact">
+    <header>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="contact-section">
+        <!-- Left Column: Intro & Direct Contact Details -->
+        <div id="contact-main">
+          <span class="contact-tag">Nairobi, Kenya · EAT (UTC+3)</span>
+          <h2>Get In Touch</h2>
+          <p class="contact-lead">I would love to hear from you!</p>
+          <p class="contact-desc">
+            Whether you have a project idea, collaboration inquiry, or just want
+            to say hi, fill out the form or reach out directly.
+          </p>
+
+          <address class="contact-details">
+            <div class="detail-item">
+              <strong>Email</strong>
+              <a href="mailto:moraar976@gmail.com">moraar976@gmail.com</a>
+            </div>
+            <div class="detail-item">
+              <strong>Phone</strong>
+              <a href="tel:+2547110092234">+254 711 009 2234</a>
+            </div>
+            <div class="detail-item">
+              <strong>Availability</strong>
+              <span>
+                <time datetime="09:00">9:00 AM</time> –
+                <time datetime="17:00">5:00 PM</time> EAT (Weekdays only)
+              </span>
+              <div class="social">
+                <a
+                  href="https://github.com/moraarn"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    width="22"
+                    height="22"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M12 .7a11.6 11.6 0 0 0-3.67 22.61c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.53-1.35-1.29-1.71-1.29-1.71-1.06-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.4-1.27.74-1.56-2.58-.29-5.29-1.29-5.29-5.74 0-1.27.46-2.31 1.2-3.12-.12-.29-.52-1.48.12-3.08 0 0 .98-.31 3.2 1.19a11 11 0 0 1 5.83 0c2.21-1.5 3.19-1.19 3.19-1.19.64 1.6.24 2.79.12 3.08.75.81 1.2 1.85 1.2 3.12 0 4.46-2.72 5.45-5.31 5.74.42.36.79 1.07.79 2.16v3.18c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"
+                    />
+                  </svg>
+                  GitHub
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/ruth-moraa-5666a5233/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    width="22"
+                    height="22"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2Zm1.5 8H8v11H4.5Zm1.75-5.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM10 9h3.25v1.5h.05c.45-.85 1.55-1.78 3.22-1.78 3.43 0 4.07 2.26 4.07 5.2V20h-3.41v-5.38c0-1.28-.03-2.94-1.8-2.94-1.8 0-2.06 1.4-2.06 2.85V20H10Z"
+                    />
+                  </svg>
+                  LinkedIn
+                </a>
+              </div>
+            </div>
+          </address>
+        </div>
+
+        <!-- Right Column: Form Card -->
+        <div id="contact-form">
+          <form
+            action="mailto:moraar976@gmail.com"
+            method="post"
+            enctype="text/plain"
+          >
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">First Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Jane"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="lastname">Last Name</label>
+                <input
+                  type="text"
+                  id="lastname"
+                  name="lastname"
+                  placeholder="Doe"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject" name="subject" required>
+                <option value="" disabled selected>Select a subject</option>
+                <option value="general">General Inquiry</option>
+                <option value="project">Project Collaboration</option>
+                <option value="support">Support</option>
+                <option value="feedback">Feedback</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Tell me about your project or inquiry..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-group checkbox-group">
+              <input
+                type="checkbox"
+                id="subscribe"
+                name="subscribe"
+                value="yes"
+              />
+              <label for="subscribe"
+                >Subscribe to updates &amp; newsletter</label
+              >
+            </div>
+
+            <button type="submit" class="submit-btn">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer"
+            >GitHub</a
+          >
+        </li>
+        <li>
+          <a
+            href="https://linkedin.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+        </li>
+      </ul>
+      <p>Made with ❤️ by Ruth Moraa · © 2026</p>
+    </footer>
+  </body>
+</html>
